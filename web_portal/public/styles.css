@@ -239,6 +239,21 @@ h1 {
   color: var(--muted);
 }
 
+.admin-note {
+  margin: 10px 0 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.32);
+  color: #cbd5e1;
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.admin-note strong {
+  color: #93c5fd;
+}
+
 .hero-card {
   background: linear-gradient(160deg, rgba(17, 25, 39, 0.96), rgba(11, 17, 29, 0.96));
   border: 1px solid rgba(34, 211, 238, 0.25);

@@ -45,7 +45,7 @@
             </p>
 
             <div class="release-meta" id="release-meta">
-              <span class="meta-chip" id="meta-version">Versión v1.0.0</span>
+              <span class="meta-chip" id="meta-version">Versión v1.0.1</span>
               <span class="meta-chip" id="meta-size">Instalador autocontenido</span>
               <span class="meta-chip" id="meta-date">Sincronizado con GitHub Releases</span>
             </div>
@@ -63,7 +63,7 @@
               </a>
               <a
                 id="hero-drivers-btn"
-                href="https://github.com/Guti31/openmocap-studio/releases/latest/download/Drivers_Xsens_Awinda_Win64.exe"
+                href="https://github.com/Guti31/openmocap-studio/releases/latest/download/Drivers_Xsens_Awinda_Win64.zip"
                 target="_blank"
                 rel="noopener"
                 class="btn btn-drivers"
@@ -83,13 +83,16 @@
             </div>
 
             <p class="driver-note">
-              ¿PC limpia sin drivers USB? Un único ejecutable instala en 1 clic el driver USB Xsens (<code>VID_2639</code>) y el driver serie virtual FTDI (<code>COMx</code>).
+              Descomprime y ejecuta <code>INSTALAR_DRIVERS_COMO_ADMIN.bat</code> (si tu PC ya tiene Xsens MVN instalado, puedes omitir este paso).
+            </p>
+            <p class="admin-note">
+              <strong>En equipos de empresa o universidad:</strong> ejecuta el instalador como Administrador para instalar en Archivos de programa y, si aparece SmartScreen, elige <strong>Más información → Ejecutar de todas formas</strong>.
             </p>
           </div>
 
           <div class="hero-card">
             <div class="card-header">
-              <span>Capacidades Clave · v<span id="card-version">1.0.0</span></span>
+              <span>Capacidades Clave · v<span id="card-version">1.0.1</span></span>
               <span class="tag-live">Auto-Actualizable</span>
             </div>
             <ul class="feature-list" id="hero-features">
@@ -116,7 +119,7 @@
             <article class="step-card">
               <div class="step-num">01</div>
               <h3>Instala y Conecta</h3>
-              <p>Ejecuta el instalador <code>OpenMocap Studio Setup.exe</code>, crea tu acceso directo en el escritorio y (si es una PC limpia) ejecuta una sola vez <code>Drivers_Xsens_Awinda_Win64.exe</code> antes de conectar la antena USB Xsens Awinda.</p>
+              <p>Ejecuta <code>OpenMocap Studio Setup.exe</code> como Administrador para instalar en Archivos de programa (si aparece SmartScreen, elige <strong>Más información → Ejecutar de todas formas</strong>). Si tu PC no tiene Xsens MVN, descomprime <code>Drivers_Xsens_Awinda_Win64.zip</code> y ejecuta <code>INSTALAR_DRIVERS_COMO_ADMIN.bat</code>.</p>
             </article>
             <article class="step-card">
               <div class="step-num">02</div>

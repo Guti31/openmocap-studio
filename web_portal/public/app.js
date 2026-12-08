@@ -41,9 +41,16 @@
         assets.find(
           (a) =>
             typeof a.name === 'string' &&
+            a.name.toLowerCase().endsWith('.zip') &&
+            a.name.toLowerCase().includes('driver'),
+        ) ||
+        assets.find(
+          (a) =>
+            typeof a.name === 'string' &&
             a.name.toLowerCase().endsWith('.exe') &&
             a.name.toLowerCase().includes('driver'),
-        ) || null;
+        ) ||
+        null;
       const exeAsset =
         assets.find(
           (a) =>
@@ -92,7 +99,7 @@
     if (descEl) descEl.textContent = app.shortDesc || descEl.textContent;
     if (badgeEl) badgeEl.textContent = `${app.status || 'Disponible'} · ${app.platform || 'Windows 10/11'}`;
 
-    const cleanTag = rel && rel.tag ? rel.tag : `v${app.fallbackVersion || '1.0.0'}`;
+    const cleanTag = rel && rel.tag ? rel.tag : `v${app.fallbackVersion || '1.0.1'}`;
     if (verEl) verEl.textContent = `Versión ${cleanTag}`;
     if (cardVerEl) cardVerEl.textContent = cleanTag.replace(/^v/i, '');
     if (sizeEl) sizeEl.textContent = rel && rel.sizeMb ? `Instalador ${rel.sizeMb}` : 'Instalador Windows 64-bit';
@@ -163,7 +170,7 @@
     grid.innerHTML = filtered
       .map((app) => {
         const rel = liveReleases[app.id];
-        const ver = rel && rel.tag ? rel.tag : `v${app.fallbackVersion || '1.0.0'}`;
+        const ver = rel && rel.tag ? rel.tag : `v${app.fallbackVersion || '1.0.1'}`;
         const dlUrl = (rel && rel.downloadUrl) || app.fallbackDownloadUrl || '#';
         const sizeLabel = rel && rel.sizeMb ? ` · ${rel.sizeMb}` : '';
         const drvUrl = (rel && rel.driversDownloadUrl) || app.fallbackDriversUrl || '';

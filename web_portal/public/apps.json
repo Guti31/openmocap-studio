@@ -11,7 +11,7 @@
       "category": "Captura de Movimiento 3D / Ingeniería",
       "platform": "Windows 10/11 (64-bit)",
       "status": "Disponible",
-      "fallbackVersion": "1.0.0",
+      "fallbackVersion": "1.0.1",
       "githubRepo": "Guti31/openmocap-studio",
       "shortDesc": "Estudio profesional autocontenido para captura de movimiento inercial con sensores Xsens Awinda (17 IMUs), placas ESP32/Arduino, esqueleto articulado de 23 huesos tipo Vicon y exportación 1-clic a Blender.",
       "highlights": [
@@ -29,8 +29,8 @@
       ],
       "fallbackDownloadUrl": "https://github.com/Guti31/openmocap-studio/releases/latest",
       "repoUrl": "https://github.com/Guti31/openmocap-studio",
-      "fallbackDriversUrl": "https://github.com/Guti31/openmocap-studio/releases/latest/download/Drivers_Xsens_Awinda_Win64.exe",
-      "fallbackDriversSizeMb": "17.6 MB",
+      "fallbackDriversUrl": "https://github.com/Guti31/openmocap-studio/releases/latest/download/Drivers_Xsens_Awinda_Win64.zip",
+      "fallbackDriversSizeMb": "10.5 MB",
       "driversLabel": "Descargar Drivers Completos (Xsens + FTDI Serial)"
     }
   ],
